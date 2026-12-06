@@ -115,22 +115,8 @@ An e-commerce application featuring product management and checkout functionalit
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=C14220191&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&rank_icon=github" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=C14220191&layout=compact&count_private=true&hide_border=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=C14220191&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
----
-
-## 🤝 Let's Connect
-
-<p align="left">
-  <a href="https://github.com/C14220191">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=C14220191&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=C14220191&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
